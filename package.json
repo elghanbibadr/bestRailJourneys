@@ -9,8 +9,8 @@
   "license": "MIT",
   "scripts": {
     "test": "gulp test",
-    "start": "gulp serve",
-    "build": "gulp build"
+    "start": "node init && gulp serve",
+    "build": "node init && gulp build"
   },
   "author": {
     "name": "Hakim El Hattab",
